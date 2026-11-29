@@ -1,7 +1,7 @@
 {
-  "synced_at": "2026-11-29 05:45:05 CST",
-  "version": "202611290532",
-  "sites": 59,
+  "synced_at": "2026-11-30 05:45:01 CST",
+  "version": "202611300532",
+  "sites": 61,
   "source": "NAS trim-a22c / 192.168.1.194",
   "channels": [
     "Tailscale Funnel",
