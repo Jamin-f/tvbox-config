@@ -1,167 +1,161 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="CCTV-1" group-title="央视",CCTV-1  [34.04MB/s]
+#EXTINF:-1 tvg-name="CCTV-1" group-title="央视",CCTV-1  [29.18MB/s]
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8
 #EXTINF:-1 tvg-name="CCTV-2⚠️" group-title="央视",CCTV-2⚠️
 http://118.122.144.115:8888/newlive/live/hls/2/live.m3u8
-#EXTINF:-1 tvg-name="CCTV-3" group-title="央视",CCTV-3  [29.94MB/s]
+#EXTINF:-1 tvg-name="CCTV-3" group-title="央视",CCTV-3  [31.22MB/s]
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-3-HQ/G_CCTV-3-HQ.m3u8
-#EXTINF:-1 tvg-name="CCTV-4" group-title="央视",CCTV-4  [30.39MB/s]
+#EXTINF:-1 tvg-name="CCTV-4" group-title="央视",CCTV-4  [30.11MB/s]
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-4-HQ/G_CCTV-4-HQ.m3u8
-#EXTINF:-1 tvg-name="CCTV-5" group-title="央视",CCTV-5  [29.10MB/s]
+#EXTINF:-1 tvg-name="CCTV-5" group-title="央视",CCTV-5  [29.36MB/s]
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5-HQ/G_CCTV-5-HQ.m3u8
-#EXTINF:-1 tvg-name="CCTV-5+" group-title="央视",CCTV-5+  [9.24MB/s]
+#EXTINF:-1 tvg-name="CCTV-5+" group-title="央视",CCTV-5+  [7.11MB/s]
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5PLUS/G_CCTV-5PLUS.m3u8
-#EXTINF:-1 tvg-name="CCTV-6" group-title="央视",CCTV-6  [34.78MB/s]
+#EXTINF:-1 tvg-name="CCTV-6" group-title="央视",CCTV-6  [30.28MB/s]
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-6-HQ/G_CCTV-6-HQ.m3u8
-#EXTINF:-1 tvg-name="CCTV-7" group-title="央视",CCTV-7  [6.79MB/s]
-http://122.136.195.178:8085/hls/7/index.m3u8
-#EXTINF:-1 tvg-name="CCTV-8" group-title="央视",CCTV-8  [28.49MB/s]
+#EXTINF:-1 tvg-name="CCTV-7" group-title="央视",CCTV-7  [28.69MB/s]
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-7-HQ/G_CCTV-7-HQ.m3u8
+#EXTINF:-1 tvg-name="CCTV-8" group-title="央视",CCTV-8  [8.39MB/s]
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-8-HQ/G_CCTV-8-HQ.m3u8
-#EXTINF:-1 tvg-name="CCTV-9" group-title="央视",CCTV-9  [40.20MB/s]
+#EXTINF:-1 tvg-name="CCTV-9" group-title="央视",CCTV-9  [37.79MB/s]
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-9-HQ/G_CCTV-9-HQ.m3u8
-#EXTINF:-1 tvg-name="CCTV-10" group-title="央视",CCTV-10  [34.17MB/s]
+#EXTINF:-1 tvg-name="CCTV-10" group-title="央视",CCTV-10  [12.04MB/s]
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-10-HQ/G_CCTV-10-HQ.m3u8
-#EXTINF:-1 tvg-name="CCTV-11" group-title="央视",CCTV-11  [10.15MB/s]
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-11-HQ/G_CCTV-11-HQ.m3u8
-#EXTINF:-1 tvg-name="CCTV-12" group-title="央视",CCTV-12  [24.83MB/s]
+#EXTINF:-1 tvg-name="CCTV-11" group-title="央视",CCTV-11  [23.37MB/s]
+https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-11-HQ/G_CCTV-11-HQ.m3u8
+#EXTINF:-1 tvg-name="CCTV-12" group-title="央视",CCTV-12  [9.50MB/s]
 https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-12-HQ/G_CCTV-12-HQ.m3u8
-#EXTINF:-1 tvg-name="CCTV-13" group-title="央视",CCTV-13  [28.84MB/s]
+#EXTINF:-1 tvg-name="CCTV-13" group-title="央视",CCTV-13  [21.45MB/s]
 https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-13-HQ/G_CCTV-13-HQ.m3u8
-#EXTINF:-1 tvg-name="CCTV-14" group-title="央视",CCTV-14  [10.50MB/s]
-https://event.pull.hebtv.com/jishi/cp2.m3u8
-#EXTINF:-1 tvg-name="CCTV-15" group-title="央视",CCTV-15  [17.52MB/s]
+#EXTINF:-1 tvg-name="CCTV-14" group-title="央视",CCTV-14  [32.60MB/s]
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-14-HQ/G_CCTV-14-HQ.m3u8
+#EXTINF:-1 tvg-name="CCTV-15" group-title="央视",CCTV-15  [10.24MB/s]
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-15-HQ/G_CCTV-15-HQ.m3u8
-#EXTINF:-1 tvg-name="CCTV-16" group-title="央视",CCTV-16  [2.43MB/s]
-http://27.129.145.110:4433/hls/16/index.m3u8
-#EXTINF:-1 tvg-name="CCTV-17" group-title="央视",CCTV-17  [36.16MB/s]
+#EXTINF:-1 tvg-name="CCTV-16" group-title="央视",CCTV-16  [6.70MB/s]
+http://122.136.195.178:8085/hls/16/index.m3u8
+#EXTINF:-1 tvg-name="CCTV-17" group-title="央视",CCTV-17  [10.12MB/s]
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-HQ/G_CCTV-17-HQ.m3u8
 #EXTINF:-1 tvg-name="CGTN" group-title="央视",CGTN  [25.31MB/s]
 http://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd.m3u8
-#EXTINF:-1 tvg-name="Chifeng Comprehensive News Chanel" group-title="其他",Chifeng Comprehensive News Chanel  [3.32MB/s]
+#EXTINF:-1 tvg-name="Chifeng Comprehensive News Chanel" group-title="其他",Chifeng Comprehensive News Chanel  [3.67MB/s]
 http://play1-qk.nmtv.cn/live/1735546697341033.m3u8
-#EXTINF:-1 tvg-name="Kangba TV" group-title="其他",Kangba TV  [9.03MB/s]
+#EXTINF:-1 tvg-name="Kangba TV" group-title="其他",Kangba TV  [10.34MB/s]
 http://110.185.237.164:8888/hls/30/index.m3u8
-#EXTINF:-1 tvg-name="QTV-1" group-title="其他",QTV-1  [3.18MB/s]
+#EXTINF:-1 tvg-name="QTV-1" group-title="其他",QTV-1  [8.38MB/s]
 http://video10.qtv.com.cn/drm/qtv1at/manifest.m3u8
-#EXTINF:-1 tvg-name="QTV-2" group-title="其他",QTV-2  [3.26MB/s]
+#EXTINF:-1 tvg-name="QTV-2" group-title="其他",QTV-2  [6.36MB/s]
 http://video10.qtv.com.cn/drm/qtv2at/manifest.m3u8
-#EXTINF:-1 tvg-name="QTV-3" group-title="其他",QTV-3  [2.69MB/s]
+#EXTINF:-1 tvg-name="QTV-3" group-title="其他",QTV-3  [6.56MB/s]
 http://video10.qtv.com.cn/drm/qtv3at/manifest.m3u8
-#EXTINF:-1 tvg-name="QTV-4" group-title="其他",QTV-4  [3.44MB/s]
+#EXTINF:-1 tvg-name="QTV-4" group-title="其他",QTV-4  [6.89MB/s]
 http://video10.qtv.com.cn/drm/qtv4at/manifest.m3u8
-#EXTINF:-1 tvg-name="QTV-5" group-title="其他",QTV-5  [3.85MB/s]
+#EXTINF:-1 tvg-name="QTV-5" group-title="其他",QTV-5  [5.88MB/s]
 http://video10.qtv.com.cn/drm/qtv5at/manifest.m3u8
-#EXTINF:-1 tvg-name="Siping TV" group-title="其他",Siping TV  [0.84MB/s]
+#EXTINF:-1 tvg-name="Siping TV" group-title="其他",Siping TV  [0.77MB/s]
 http://stream2.jlntv.cn/sptv/sd/live.m3u8?_upt=f27750421743154598
-#EXTINF:-1 tvg-name="Xinjiang TV 3" group-title="其他",Xinjiang TV 3  [3.31MB/s]
+#EXTINF:-1 tvg-name="Xinjiang TV 3" group-title="其他",Xinjiang TV 3  [3.39MB/s]
 http://218.84.35.38:3000/m3u8/live/tctv-2/index.m3u8
-#EXTINF:-1 tvg-name="三沙卫视" group-title="卫视",三沙卫视  [0.61MB/s]
+#EXTINF:-1 tvg-name="三沙卫视" group-title="卫视",三沙卫视  [0.62MB/s]
 http://221.226.51.220:50081/newlive/live/hls/38/live.m3u8
-#EXTINF:-1 tvg-name="东南卫视" group-title="卫视",东南卫视  [11.15MB/s]
+#EXTINF:-1 tvg-name="东南卫视" group-title="卫视",东南卫视  [11.38MB/s]
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_DONGNAN-HQ/G_DONGNAN-HQ.m3u8
-#EXTINF:-1 tvg-name="东方卫视" group-title="卫视",东方卫视  [27.59MB/s]
+#EXTINF:-1 tvg-name="东方卫视" group-title="卫视",东方卫视  [12.70MB/s]
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_DONGFANG-HQ/G_DONGFANG-HQ.m3u8
-#EXTINF:-1 tvg-name="之江纪录" group-title="其他",之江纪录  [5.51MB/s]
+#EXTINF:-1 tvg-name="之江纪录" group-title="其他",之江纪录  [11.19MB/s]
 http://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8
-#EXTINF:-1 tvg-name="云南卫视" group-title="卫视",云南卫视  [11.88MB/s]
-https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_YUNNAN-HQ/G_YUNNAN-HQ.m3u8
-#EXTINF:-1 tvg-name="人间卫视" group-title="卫视",人间卫视  [1.43MB/s]
+#EXTINF:-1 tvg-name="云南卫视" group-title="卫视",云南卫视  [34.36MB/s]
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_YUNNAN-HQ/G_YUNNAN-HQ.m3u8
+#EXTINF:-1 tvg-name="人间卫视" group-title="卫视",人间卫视  [1.28MB/s]
 https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w511254805.m3u8
-#EXTINF:-1 tvg-name="兵团卫视" group-title="卫视",兵团卫视  [6.85MB/s]
+#EXTINF:-1 tvg-name="兵团卫视" group-title="卫视",兵团卫视  [9.35MB/s]
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_BINGTUAN/G_BINGTUAN.m3u8
-#EXTINF:-1 tvg-name="内蒙古卫视" group-title="卫视",内蒙古卫视  [9.84MB/s]
+#EXTINF:-1 tvg-name="内蒙古卫视" group-title="卫视",内蒙古卫视  [10.85MB/s]
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_NEIMENGGU/G_NEIMENGGU.m3u8
-#EXTINF:-1 tvg-name="农林卫视" group-title="卫视",农林卫视  [9.00MB/s]
+#EXTINF:-1 tvg-name="农林卫视" group-title="卫视",农林卫视  [8.55MB/s]
 http://222.90.21.30:9901/hls/66/index.m3u8
 #EXTINF:-1 tvg-name="北京卫视" group-title="卫视",北京卫视  [5.11MB/s]
 http://120.211.62.180:8000/hls/35/index.m3u8
-#EXTINF:-1 tvg-name="北京卫视4K" group-title="其他",北京卫视4K  [10.88MB/s]
+#EXTINF:-1 tvg-name="北京卫视4K" group-title="其他",北京卫视4K  [28.33MB/s]
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_BEIJING-HQ/G_BEIJING-HQ.m3u8
-#EXTINF:-1 tvg-name="南方卫视" group-title="卫视",南方卫视  [4.64MB/s]
-http://116.77.33.98:44330/tsfile/live/1007_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 tvg-name="厦门卫视" group-title="卫视",厦门卫视  [15.58MB/s]
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_XIAMEN/G_XIAMEN.m3u8
-#EXTINF:-1 tvg-name="吉林卫视" group-title="卫视",吉林卫视  [32.46MB/s]
+#EXTINF:-1 tvg-name="厦门卫视" group-title="卫视",厦门卫视  [7.02MB/s]
+http://110.80.17.38:9999/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="吉林卫视" group-title="卫视",吉林卫视  [10.45MB/s]
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JILIN-HQ/G_JILIN-HQ.m3u8
-#EXTINF:-1 tvg-name="四川卫视" group-title="卫视",四川卫视  [12.13MB/s]
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SICHUAN-HQ/G_SICHUAN-HQ.m3u8
-#EXTINF:-1 tvg-name="大湾区卫视" group-title="卫视",大湾区卫视  [1.33MB/s]
+#EXTINF:-1 tvg-name="四川卫视" group-title="卫视",四川卫视  [7.23MB/s]
+https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SICHUAN-HQ/G_SICHUAN-HQ.m3u8
+#EXTINF:-1 tvg-name="大湾区卫视" group-title="卫视",大湾区卫视  [1.82MB/s]
 http://120.238.84.45:9901/tsfile/live/1015_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="天津卫视" group-title="卫视",天津卫视  [12.82MB/s]
+#EXTINF:-1 tvg-name="天津卫视" group-title="卫视",天津卫视  [16.66MB/s]
 http://218.13.139.26:9901/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="宁夏卫视" group-title="卫视",宁夏卫视  [11.34MB/s]
+#EXTINF:-1 tvg-name="宁夏卫视" group-title="卫视",宁夏卫视  [9.43MB/s]
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_NINGXIA/G_NINGXIA.m3u8
-#EXTINF:-1 tvg-name="安徽卫视" group-title="卫视",安徽卫视  [27.06MB/s]
+#EXTINF:-1 tvg-name="安徽卫视" group-title="卫视",安徽卫视  [5.31MB/s]
 https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_ANHUI-HQ/G_ANHUI-HQ.m3u8
-#EXTINF:-1 tvg-name="山东卫视" group-title="卫视",山东卫视  [20.53MB/s]
-https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHANDONG-HQ/G_SHANDONG-HQ.m3u8
-#EXTINF:-1 tvg-name="山东教育卫视" group-title="卫视",山东教育卫视  [6.16MB/s]
+#EXTINF:-1 tvg-name="山东卫视" group-title="卫视",山东卫视  [10.37MB/s]
+http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8
+#EXTINF:-1 tvg-name="山东教育卫视" group-title="卫视",山东教育卫视  [6.47MB/s]
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SDETV/G_SDETV.m3u8
-#EXTINF:-1 tvg-name="山西卫视" group-title="卫视",山西卫视  [10.12MB/s]
+#EXTINF:-1 tvg-name="山西卫视" group-title="卫视",山西卫视  [22.25MB/s]
 https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHANXI-HQ/G_SHANXI-HQ.m3u8
-#EXTINF:-1 tvg-name="峨眉电影" group-title="其他",峨眉电影  [0.77MB/s]
+#EXTINF:-1 tvg-name="峨眉电影" group-title="其他",峨眉电影  [0.93MB/s]
 http://118.122.144.115:8888/newlive/live/hls/32/live.m3u8
-#EXTINF:-1 tvg-name="广东卫视" group-title="卫视",广东卫视  [0.92MB/s]
-http://118.122.144.115:8888/newlive/live/hls/31/live.m3u8
-#EXTINF:-1 tvg-name="广东卫视4K" group-title="其他",广东卫视4K  [7.92MB/s]
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUANGDONG-HQ/G_GUANGDONG-HQ.m3u8
-#EXTINF:-1 tvg-name="广西卫视" group-title="卫视",广西卫视  [6.01MB/s]
+#EXTINF:-1 tvg-name="广东卫视" group-title="卫视",广东卫视  [9.54MB/s]
+http://222.90.21.30:9901/hls/22/index.m3u8
+#EXTINF:-1 tvg-name="广西卫视" group-title="卫视",广西卫视  [32.60MB/s]
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUANGXI-HQ/G_GUANGXI-HQ.m3u8
 #EXTINF:-1 tvg-name="延边卫视" group-title="卫视",延边卫视  [18.68MB/s]
 https://srs.iyb983.cn/video/CYS/index.m3u8
-#EXTINF:-1 tvg-name="文化旅游" group-title="其他",文化旅游  [1.23MB/s]
+#EXTINF:-1 tvg-name="文化旅游" group-title="其他",文化旅游  [1.40MB/s]
 http://118.122.144.115:8888/newlive/live/hls/34/live.m3u8
-#EXTINF:-1 tvg-name="新疆卫视" group-title="卫视",新疆卫视  [6.27MB/s]
+#EXTINF:-1 tvg-name="新疆卫视" group-title="卫视",新疆卫视  [6.60MB/s]
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_XINJIANG/G_XINJIANG.m3u8
-#EXTINF:-1 tvg-name="星空卫视" group-title="卫视",星空卫视  [2.26MB/s]
-http://116.77.33.98:44330/tsfile/live/1012_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 tvg-name="江苏卫视" group-title="卫视",江苏卫视  [11.29MB/s]
+#EXTINF:-1 tvg-name="江苏卫视" group-title="卫视",江苏卫视  [17.45MB/s]
 https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JIANGSU-HQ/G_JIANGSU-HQ.m3u8
-#EXTINF:-1 tvg-name="江西卫视" group-title="卫视",江西卫视  [10.42MB/s]
+#EXTINF:-1 tvg-name="江西卫视" group-title="卫视",江西卫视  [11.71MB/s]
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JIANGXI-HQ/G_JIANGXI-HQ.m3u8
-#EXTINF:-1 tvg-name="河北卫视" group-title="卫视",河北卫视  [25.06MB/s]
-https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEBEI-HQ/G_HEBEI-HQ.m3u8
-#EXTINF:-1 tvg-name="河南卫视" group-title="卫视",河南卫视  [12.35MB/s]
+#EXTINF:-1 tvg-name="河北卫视" group-title="卫视",河北卫视  [36.87MB/s]
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEBEI-HQ/G_HEBEI-HQ.m3u8
+#EXTINF:-1 tvg-name="河南卫视" group-title="卫视",河南卫视  [10.36MB/s]
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HENAN-HQ/G_HENAN-HQ.m3u8
-#EXTINF:-1 tvg-name="浙江卫视" group-title="卫视",浙江卫视  [19.51MB/s]
-https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_ZHEJIANG-HQ/G_ZHEJIANG-HQ.m3u8
-#EXTINF:-1 tvg-name="浙江国际" group-title="其他",浙江国际  [4.22MB/s]
+#EXTINF:-1 tvg-name="浙江卫视" group-title="卫视",浙江卫视  [7.45MB/s]
+https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8
+#EXTINF:-1 tvg-name="浙江国际" group-title="其他",浙江国际  [8.23MB/s]
 http://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8
-#EXTINF:-1 tvg-name="浙江教科" group-title="其他",浙江教科  [5.56MB/s]
+#EXTINF:-1 tvg-name="浙江教科" group-title="其他",浙江教科  [11.33MB/s]
 http://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8
-#EXTINF:-1 tvg-name="浙江新闻" group-title="其他",浙江新闻  [4.65MB/s]
+#EXTINF:-1 tvg-name="浙江新闻" group-title="其他",浙江新闻  [8.34MB/s]
 https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8?
-#EXTINF:-1 tvg-name="浙江民生" group-title="其他",浙江民生  [5.85MB/s]
+#EXTINF:-1 tvg-name="浙江民生" group-title="其他",浙江民生  [10.81MB/s]
 http://ali-m-l.cztv.com/channels/lantian/channel06/1080p.m3u8
-#EXTINF:-1 tvg-name="浙江经济" group-title="其他",浙江经济  [4.52MB/s]
+#EXTINF:-1 tvg-name="浙江经济" group-title="其他",浙江经济  [8.56MB/s]
 http://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8
-#EXTINF:-1 tvg-name="海南卫视" group-title="卫视",海南卫视  [9.67MB/s]
+#EXTINF:-1 tvg-name="海南卫视" group-title="卫视",海南卫视  [10.07MB/s]
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HAINAN-HQ/G_HAINAN-HQ.m3u8
-#EXTINF:-1 tvg-name="深圳卫视" group-title="卫视",深圳卫视  [0.84MB/s]
+#EXTINF:-1 tvg-name="深圳卫视" group-title="卫视",深圳卫视  [0.63MB/s]
 http://118.122.144.115:8888/newlive/live/hls/33/live.m3u8
-#EXTINF:-1 tvg-name="深圳卫视4K" group-title="其他",深圳卫视4K  [30.43MB/s]
+#EXTINF:-1 tvg-name="深圳卫视4K" group-title="其他",深圳卫视4K  [23.95MB/s]
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHENZHEN-HQ/G_SHENZHEN-HQ.m3u8
-#EXTINF:-1 tvg-name="湖北卫视" group-title="卫视",湖北卫视  [13.08MB/s]
+#EXTINF:-1 tvg-name="湖北卫视" group-title="卫视",湖北卫视  [11.62MB/s]
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HUBEI-HQ/G_HUBEI-HQ.m3u8
-#EXTINF:-1 tvg-name="湖南卫视" group-title="卫视",湖南卫视  [30.78MB/s]
+#EXTINF:-1 tvg-name="湖南卫视" group-title="卫视",湖南卫视  [27.61MB/s]
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HUNAN-HQ/G_HUNAN-HQ.m3u8
-#EXTINF:-1 tvg-name="甘肃卫视" group-title="卫视",甘肃卫视  [11.52MB/s]
+#EXTINF:-1 tvg-name="甘肃卫视" group-title="卫视",甘肃卫视  [6.34MB/s]
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GANSU-HQ/G_GANSU-HQ.m3u8
-#EXTINF:-1 tvg-name="福建海峡卫视" group-title="卫视",福建海峡卫视  [5.64MB/s]
+#EXTINF:-1 tvg-name="福建海峡卫视" group-title="卫视",福建海峡卫视  [4.24MB/s]
 http://218.104.239.114:9901/tsfile/live/0150_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="西藏卫视" group-title="卫视",西藏卫视  [7.31MB/s]
+#EXTINF:-1 tvg-name="西藏卫视" group-title="卫视",西藏卫视  [11.27MB/s]
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_XIZANG/G_XIZANG.m3u8
-#EXTINF:-1 tvg-name="贵州卫视" group-title="卫视",贵州卫视  [9.92MB/s]
+#EXTINF:-1 tvg-name="贵州卫视" group-title="卫视",贵州卫视  [6.45MB/s]
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUIZHOU-HQ/G_GUIZHOU-HQ.m3u8
-#EXTINF:-1 tvg-name="辽宁卫视" group-title="卫视",辽宁卫视  [29.85MB/s]
+#EXTINF:-1 tvg-name="辽宁卫视" group-title="卫视",辽宁卫视  [5.68MB/s]
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_LIAONING-HQ/G_LIAONING-HQ.m3u8
-#EXTINF:-1 tvg-name="重庆卫视" group-title="卫视",重庆卫视  [12.85MB/s]
+#EXTINF:-1 tvg-name="重庆卫视" group-title="卫视",重庆卫视  [30.28MB/s]
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CHONGQING-HQ/G_CHONGQING-HQ.m3u8
-#EXTINF:-1 tvg-name="金鹰卡通" group-title="其他",金鹰卡通  [0.51MB/s]
+#EXTINF:-1 tvg-name="金鹰卡通" group-title="其他",金鹰卡通  [0.81MB/s]
 http://118.122.144.115:8888/newlive/live/hls/40/live.m3u8
-#EXTINF:-1 tvg-name="陕西卫视" group-title="卫视",陕西卫视  [17.24MB/s]
+#EXTINF:-1 tvg-name="陕西卫视" group-title="卫视",陕西卫视  [25.21MB/s]
 http://gd.109926.xyz:9901/tsfile/live/0136_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="青海卫视" group-title="卫视",青海卫视  [6.16MB/s]
+#EXTINF:-1 tvg-name="青海卫视" group-title="卫视",青海卫视  [6.73MB/s]
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_QINGHAI/G_QINGHAI.m3u8
-#EXTINF:-1 tvg-name="黑龙江卫视" group-title="卫视",黑龙江卫视  [28.04MB/s]
+#EXTINF:-1 tvg-name="黑龙江卫视" group-title="卫视",黑龙江卫视  [11.61MB/s]
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEILONGJIANG-HQ/G_HEILONGJIANG-HQ.m3u8
